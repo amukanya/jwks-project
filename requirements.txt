@@ -1,0 +1,17 @@
+# FastAPI framework for building the JWKS server
+fastapi
+
+# ASGI server used to run the FastAPI app locally
+uvicorn
+
+# JWT library with cryptography backend for RSA signing
+python-jose[cryptography]
+
+# Testing framework
+pytest
+
+# Test coverage reporting
+pytest-cov
+
+# Cryptographic primitives for RSA key generation and serialization
+cryptography
